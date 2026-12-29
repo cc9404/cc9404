@@ -13,8 +13,10 @@ Hello, I'm Ethan. Graduate student in Integrated Marketing (Marketing Analytics)
 
 ### 📂 Featured Projects
 
-Explore my featured data analytics portfolios across e-commerce, customer retention, and algorithmic segmentation:
+Explore my featured data analytics portfolios across agentic marketing automation, e-commerce, customer retention, and algorithmic segmentation:
 
+- 🤖 [**GEO Competitor Monitor — Agentic Marketing Automation**](https://github.com/cc9404/geo-competitor-monitor)  
+  *11-node n8n and Claude workflow auditing pricing pages and AI-search readiness (GEO) across Claude, ChatGPT, and Cursor, normalizing outputs into dual-tab Google Sheets (`Competitors` & `Action_Items`), and dispatching `FAQPage` JSON-LD alerts via Gmail when `GEO_Score < 7`.*
 - 💳 [**Card Portfolio Management**](https://github.com/cc9404/card_portfolio_management)  
   *SQL-first credit card portfolio diagnostic evaluating tier health KPIs, segment mix, product penetration, inactivity drivers, and sized issuer opportunities across 10,127 accounts.*
 - 📊 [**Telco Customer Retention & Churn Analytics**](https://github.com/cc9404/telco_retention_and_churn_analytics)  
@@ -33,6 +35,7 @@ Explore my featured data analytics portfolios across e-commerce, customer retent
 - **Languages:** SQL (MySQL 8.0), Python (Pandas, NumPy, Scikit-learn, NetworkX), SAS
 - **Databases & Warehouses:** MySQL, Google BigQuery, Google Cloud Platform
 - **Analytics & Visualization:** Looker Studio, Tableau, Jupyter Notebook, PyCharm, Google Analytics 4 (GA4)
+- **Automation & AI Workflows:** n8n, Anthropic Claude API, Generative Engine Optimization (GEO), JSON-LD Schema
 - **Core Competencies:** Cohort Retention Analysis, Customer Lifetime Value (CLTV), A/B Testing, RFM Segmentation, Association Rule Mining
 
 ---
