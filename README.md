@@ -39,5 +39,5 @@ Explore my featured data analytics portfolios across e-commerce, customer retent
 
 ### 📫 Connect with Me
 
-- **LinkedIn:** [linkedin.com/in/cc9404](https://www.linkedin.com/in/chun-yang-c-8ba158365/)
+- **LinkedIn:** [linkedin.com/in/cc9404]([https://www.linkedin.com/in/chun-yang-c-8ba158365/](https://www.linkedin.com/in/chun-yang-ethan-c-8ba158365/))
 - **Email:** [cc9404@nyu.edu](mailto:cc9404@nyu.edu)
